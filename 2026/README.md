@@ -1,1 +1,1 @@
-TidyTuesday analysis for 2026
+TidyTuesday analyses for 2026
